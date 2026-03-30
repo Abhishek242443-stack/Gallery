@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Image Gallery |Abhishek
+    </title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: system-ui, 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+            background: #f5f7fb;
+            color: #1e2a3a;
+            line-height: 1.5;
+            padding: 2rem 1.5rem;
+        }
+
+        .gallery-container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #1e4663, #2c7da0);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            text-align: center;
+            margin-bottom: 0.5rem;
+        }
+
+        .subhead {
+            text-align: center;
+            color: #4a6272;
+            margin-bottom: 2rem;
+            font-size: 1rem;
+        }
+
+        /* CSS Grid layout for the gallery */
+        .image-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 1.5rem;
+            align-items: stretch;
+        }
+
+        /* Card style for each image */
+        .gallery-item {
+            background: #ffffff;
+            border-radius: 1.25rem;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+            border: 1px solid #eef2f8;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 18px 30px -10px rgba(0, 0, 0, 0.12);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.02);
+        }
+
+        .image-caption {
+            padding: 0.8rem 1rem 1rem;
+            background: #ffffff;
+        }
+
+        .image-caption h3 {
+            font-size: 1rem;
+            font-weight: 600;
+            color: #1e4663;
+            margin-bottom: 0.25rem;
+        }
+
+        .image-caption p {
+            font-size: 0.8rem;
+            color: #6c7e91;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 2.5rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid #e2e8f0;
+            font-size: 0.8rem;
+            color: #6c7e91;
+        }
+
+        @media (max-width: 640px) {
+            body {
+                padding: 1rem;
+            }
+            .image-grid {
+                gap: 1rem;
+                grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+            }
+            .gallery-item img {
+                height: 180px;
+            }
+            h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="gallery-container">
+        <h1>📸 Image Gallery</h1>
+        <div class="subhead">Beautiful Animals </div>
+
+        <div class="image-grid">
+            <div class="gallery-item">
+                <img src="D:\DOCUMENT  ABHISHEK\KODBUD_intern\Gallery\lion" alt="Lion" loading="lazy">
+                <div class="image-caption">
+                    <h3>Lion</h3>
+                    <p>The lion is a powerful wild animal known as the “King of the Jungle.”</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="D:\DOCUMENT  ABHISHEK\KODBUD_intern\Gallery\tiger" alt="Tiger" loading="lazy">
+                <div class="image-caption">
+                    <h3>Tiger</h3>
+                    <p>The tiger is the largest wild cat, known for its strength and distinctive orange coat with black stripes.</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="D:\DOCUMENT  ABHISHEK\KODBUD_intern\Gallery\panda" alt="Panda" loading="lazy">
+                <div class="image-caption">
+                    <h3>Panda</h3>
+                    <p>The panda is a gentle bear known for its black-and-white fur and love for eating bamboo.</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="D:\DOCUMENT  ABHISHEK\KODBUD_intern\Gallery\zebra" alt="Zebra" loading="lazy">
+                <div class="image-caption">
+                    <h3>Zebra</h3>
+                    <p>The zebra is a wild animal known for its unique black-and-white striped body.</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="D:\DOCUMENT  ABHISHEK\KODBUD_intern\Gallery\fox" alt="Fox" loading="lazy">
+                <div class="image-caption">
+                    <h3>Fox</h3>
+                    <p>The fox is a clever and adaptable animal known for its sharp intelligence and bushy tail.</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="D:\DOCUMENT  ABHISHEK\KODBUD_intern\Gallery\giraffe" alt="Giraffe" loading="lazy">
+                <div class="image-caption">
+                    <h3>Giraffe</h3>
+                    <p>The giraffe is the tallest land animal, known for its long neck and legs.</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="D:\DOCUMENT  ABHISHEK\KODBUD_intern\Gallery\bear" alt="Bear" loading="lazy">
+                <div class="image-caption">
+                    <h3>Bear</h3>
+                    <p>The bear is a large, strong mammal known for its thick fur and powerful build.</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="D:\DOCUMENT  ABHISHEK\KODBUD_intern\Gallery\cheetah" alt="Cheetah" loading="lazy">
+                <div class="image-caption">
+                    <h3>Cheetah</h3>
+                    <p>The cheetah is the fastest land animal, known for its incredible speed and slender body.</p>
+                </div>
+            </div>
+
+        <footer>
+            🖼️ Responsive CSS Grid Gallery 
+        </footer>
+    </div>
+</body>
+</html>
